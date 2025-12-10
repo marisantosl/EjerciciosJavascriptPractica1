@@ -4,5 +4,3 @@ let student2Courses = ['Geography', 'Spanish', 'Programming'];
 export function iguales() {
   return student1Courses.filter(m => student2Courses.includes(m));
 }
-
-

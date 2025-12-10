@@ -1,29 +1,30 @@
 export let people = ["Maria", "Dani", "Luis", "Juan", "Camila"];
 //Escribe un comando que imprima a todas las personas de la lista.
 export function imprimirPeople() {
+  console.log("--------------INICIO EJERCICIO 5---------------------")
   console.log(people.join(", "));
 }
-imprimirPeople();
+
 //Escribe el comando para eliminar a "Dani" del arreglo.
 export function eliminarDani(){
     people.splice(1,1)
     console.log(people.join(", "));
 }
-eliminarDani();
+
 
 //Escribe el comando para eliminar a "Juan" del arreglo.
 export function eliminarJuan(){
     people.splice(2,1)
     console.log(people.join(", "));
 }
-eliminarJuan();
+
 //Escribe el comando para mover a "Luis" al inicio del arreglo.
 export function inicioLuis(){
     let guardarLuis=people.splice(1,1)
     people.unshift(guardarLuis);
     console.log(people.join(", "));
 }
-inicioLuis();
+
 //Escribe el comando para agregar tu nombre al final del arreglo.
 people.push("Mari Paz");
 console.log(people.join(", "));

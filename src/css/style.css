@@ -1,0 +1,59 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffd6e8, #ffe9f3);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    background: #fff8fd;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    width: 280px;
+    cursor: pointer;
+    transition: 0.4s ease;
+    box-shadow: 0 10px 25px rgba(255, 100, 150, 0.2);
+}
+
+.card:hover {
+    transform: scale(1.05) rotate(-1deg);
+    box-shadow: 0 15px 35px rgba(255, 100, 150, 0.3);
+}
+
+.mensaje-oculto {
+    margin-top: 15px;
+    font-size: 1rem;
+    opacity: 0;
+    transition: 0.6s ease;
+}
+
+.card.abierta .mensaje-oculto {
+    opacity: 1;
+}
+  /* ❄️ Copos de nieve */
+        .snowflake {
+            position: fixed;
+            top: -10px;
+            color: white;
+            font-size: 1rem;
+            opacity: 0.9;
+            pointer-events: none;
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(110vh);
+                opacity: 0;
+            }
+        }
+
+        @keyframes fadeIn {
+            from { opacity:0; transform: translateY(20px); }
+            to   { opacity:1; transform: translateY(0); }
+        }
